@@ -1,6 +1,12 @@
 import { Stack } from "expo-router";
+import { StatusBar } from "react-native";
 import "../global.css";
 
 export default function RootLayout() {
-  return <Stack />;
+  return (
+    <>
+      <StatusBar barStyle="dark-content" backgroundColor="white" />
+      <Stack screenOptions={{ headerShown: false }} />
+    </>
+  );
 }
